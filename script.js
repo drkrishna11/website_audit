@@ -108,7 +108,7 @@ document.addEventListener('DOMContentLoaded', function() {
             // Use environment variable or fallback to localhost for development
             const API_BASE = window.location.hostname === 'localhost' 
                 ? 'http://localhost:5000' 
-                : 'https://seo-audit-backend.onrender.com/api/analyze';
+                : 'https://seo-audit-l1qe.onrender.com';
             
             const response = await fetch(`${API_BASE}/api/analyze`, {
                 method: 'POST',
