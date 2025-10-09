@@ -1,0 +1,13 @@
+{
+  "name": "mtseo-analyzer",
+  "version": "1.0.0",
+  "description": "Website SEO Analyzer",
+  "scripts": {
+    "build": "echo 'Static site - no build needed'",
+    "dev": "python -m http.server 8000"
+  },
+  "keywords": ["seo", "analyzer", "website", "optimization"],
+  "author": "MTSEO",
+  "license": "MIT"
+}
+
