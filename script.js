@@ -862,7 +862,7 @@ async function startWebsiteScan() {
     
     try {
         // Call the backend API
-        const response = await fetch(`${API_BASE}/api/scan-website`, {
+        const response = await fetch('/api/scan-website', {
             method: 'POST',
             headers: {
                 'Content-Type': 'application/json',
