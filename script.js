@@ -1,6 +1,12 @@
 // SEO Analyzer JavaScript functionality
 
 document.addEventListener('DOMContentLoaded', function() {
+
+    // Define API base URL globally for all functions
+    const API_BASE = window.location.hostname === 'localhost'
+        ? 'http://localhost:5000'
+        : 'https://seo-audit-l1qe.onrender.com';
+    
     const urlInput = document.getElementById('urlInput');
     const analyzeButton = document.getElementById('analyzeButton');
     
@@ -106,9 +112,9 @@ document.addEventListener('DOMContentLoaded', function() {
     async function performSEOAnalysis(url) {
         try {
             // Use environment variable or fallback to localhost for development
-            const API_BASE = window.location.hostname === 'localhost' 
-                ? 'http://localhost:5000' 
-                : 'https://seo-audit-l1qe.onrender.com';
+             // const API_BASE = window.location.hostname === 'localhost' 
+                // ? 'http://localhost:5000' 
+                 // : 'https://seo-audit-l1qe.onrender.com';
             
             const response = await fetch(`${API_BASE}/api/analyze`, {
                 method: 'POST',
