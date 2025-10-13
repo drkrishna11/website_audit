@@ -106,9 +106,9 @@ document.addEventListener('DOMContentLoaded', function() {
     async function performSEOAnalysis(url) {
         try {
             // Use environment variable or fallback to localhost for development
-            const API_BASE = window.location.hostname === 'localhost' 
-                ? 'http://localhost:5000' 
-                : window.location.origin;
+           const API_BASE = window.location.hostname === 'localhost'
+            ? 'http://localhost:5000'
+            : 'https://seo-audit-l1qe.onrender.com';
             
             const response = await fetch(`${API_BASE}/api/analyze`, {
                 method: 'POST',
